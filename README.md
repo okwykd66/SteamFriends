@@ -14,7 +14,10 @@
 
 ## Steam好友列表
 
-| Avatar                                                                            | Name               | steamid                                                                     | is_friend   | BFD                 | Remark   |
-|:----------------------------------------------------------------------------------|:-------------------|:----------------------------------------------------------------------------|:------------|:--------------------|:---------|
-| ![](https://avatars.steamstatic.com/d41abd4be0b3769e1919802da758591a11639b13.jpg) | Felix_SYS          | [76561199384218136](https://steamcommunity.com/profiles/76561199384218136/) | ✅           | 2022-08-14 01:06:38 |          |
-| ![](https://avatars.steamstatic.com/ef15d4fa577672454e11c4dc5fbfa9fc71722ede.jpg) | ROOT               | [76561199211756935](https://steamcommunity.com/profiles/76561199211756935/) | ✅           | 2021-10-02 11:23:03 |          |
+| Avatar                                                                            | Name      | steamid                                                                     | is_friend   | BFD                 | Remark   | removed_time        |
+|:----------------------------------------------------------------------------------|:----------|:----------------------------------------------------------------------------|:------------|:--------------------|:---------|:--------------------|
+| ![](https://avatars.steamstatic.com/d41abd4be0b3769e1919802da758591a11639b13.jpg) | Felix_SYS | [76561199384218136](https://steamcommunity.com/profiles/76561199384218136/) | ❌           | 2022-08-14 01:06:38 |          | 2026-12-30 12:25:02 |
+| ![](https://avatars.steamstatic.com/ef15d4fa577672454e11c4dc5fbfa9fc71722ede.jpg) | ROOT      | [76561199211756935](https://steamcommunity.com/profiles/76561199211756935/) | ❌           | 2021-10-02 11:23:03 |          | 2026-12-30 12:25:02 |
+| ![](https://avatars.steamstatic.com/826487828f95213a74821c23c9f27590df39e331.jpg) | 缘璃nanco   | [76561199472639883](https://steamcommunity.com/profiles/76561199472639883/) | ✅           | 2024-08-31 22:29:52 |          |                     |
+| ![](https://avatars.steamstatic.com/b147b8317de08f271da9d15262593d0497157330.jpg) | 是韬不是稻     | [76561199558503414](https://steamcommunity.com/profiles/76561199558503414/) | ✅           | 2025-08-03 15:07:29 |          |                     |
+| ![](https://avatars.steamstatic.com/e0be705424acb7b553f61ccb6f673a939be14ef2.jpg) | NcRM.     | [76561199183563429](https://steamcommunity.com/profiles/76561199183563429/) | ✅           | 2023-10-29 10:55:34 |          |                     |
